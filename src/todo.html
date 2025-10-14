@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+<body>
+    <div id="sidebar">
+        <ul id="menu-items">
+            <li><button id="create-project-button">Create Project</button></li>
+        </ul>
+    </div>
+    <div id="title">
+        <h1>My To Do List</h1>
+    </div>
+    <div id="form-overlay">
+        <div id="form-container">
+            <form id="project-form">
+                <label for="project-title">Title: </label><br>
+                <input type="text" id="project-title" name="project-title"><br><br>
+
+                <label for="description">Description: </label><br>
+                <textarea name="description" id="description" rows="4" cols="35"></textarea><br><br>
+
+                <label for="due-date">Due Date: </label><br>
+                <input type="date" id="due-date" name="due-date"><br><br>
+
+                <label for="priority">Priority: </label><br>
+                <select name="priority" id="priority">
+                    <option value="Low" selected>Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select><br><br>
+                <div id="form-buttons">
+                    <button type="submit">Add Project</button>
+                    <button type="button" id="cancel-form">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div id="projects">
+
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
